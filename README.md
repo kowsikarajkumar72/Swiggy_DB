@@ -250,11 +250,3 @@ The SQL file also includes a KPI-style query covering total customers, restauran
 - MySQL Workbench
 
 ---
-
-## 📁 Project Structure
-
-```text
-Swiggy-SQL-Analysis/
-│
-├── swiggy.sql
-└── README.md
